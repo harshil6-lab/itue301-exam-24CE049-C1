@@ -362,10 +362,10 @@ The DoctorPanel is separated from the main application bundle using React.lazy a
 
 Production build measurements:
 
-| Build Configuration | Main JavaScript Bundle | DoctorPanel Chunk |
-|---|---:|---:|
-| Before lazy loading (eager) | Pending baseline measurement | Included in main bundle |
-| After lazy loading | 351.52 kB | 2.19 kB |
+| Build | Main JS raw size | Main JS gzip size | DoctorPanel chunk raw size | DoctorPanel chunk gzip size |
+|---|---|---:|---:|---|---:|
+| Eager baseline | 352.13 kB | 113.38 kB | Included in main bundle (no separate chunk) | — |
+| Lazy final | 351.52 kB | 113.57 kB | 2.19 kB | 0.95 kB |
 
 Additional production build results:
 
