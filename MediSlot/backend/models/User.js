@@ -1,0 +1,2 @@
+const m=require('mongoose');
+module.exports=m.model('User',new m.Schema({name:{type:String,required:true,trim:true},email:{type:String,required:true,unique:true,lowercase:true,trim:true,match:/^[^\s@]+@[^\s@]+\.[^\s@]+$/},password:{type:String,required:true,select:false},phone:{type:String,match:/^\d{10}$/},role:{type:String,enum:['patient','doctor','admin'],default:'patient'}},{timestamps:true,collection:'User'}));
